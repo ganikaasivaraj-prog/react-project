@@ -1,0 +1,33 @@
+body {
+  font-family: Arial;
+  background-color: #f2f2f2;
+}
+
+.app {
+  text-align: center;
+  padding: 50px;
+}
+
+.card {
+  background-color: white;
+  width: 300px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px gray;
+  box-sizing: 34;
+  box-shadow: 0cm;
+}
+
+.card h1 {
+  color: blue;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
